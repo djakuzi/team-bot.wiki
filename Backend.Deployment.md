@@ -1,6 +1,6 @@
 ## 1. Установка зависимостей
 
-### 1.1 Создание файла .env в корне проекта и заполнение его по [шаблону](https://github.com/djakuzi/team-bot/blob/main/template-env). Можно посмотреть пример ниже:
+### 1.1 Клонирование проекта и установка зависимостей:
 
 ```
 git clone https://github.com/djakuzi/team-bot.git
