@@ -13,7 +13,7 @@
 
 ```npx ts-node prisma/seed.ts```
 
-## 1.4 Подтянуть схему из backup базы данных
+### 1.4 Подтянуть схему из backup базы данных
 
 ``` npx prisma db pull ```
 
