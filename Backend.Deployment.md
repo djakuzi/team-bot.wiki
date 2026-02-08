@@ -41,3 +41,24 @@ npx prisma migrate deploy
 npm run prisma:seed
 ```
 
+## 3. Запуск
+
+### 3.1. В режиме разработки с автообновлением
+
+```
+npm run start:dev
+```
+
+### 3.2. В продакшн режиме
+
+```
+npm run build
+npm run start:prod
+```
+
+### 2.3. Заполнение базы начальными данными (seed)
+
+```
+npm run prisma:seed
+```
+
