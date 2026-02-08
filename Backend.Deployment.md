@@ -1,6 +1,16 @@
-## 1. Настройка переменных окружения
+## 1. Установка зависимостей
 
 ### 1.1 Создание файла .env в корне проекта и заполнение его по [шаблону](https://github.com/djakuzi/team-bot/blob/main/template-env). Можно посмотреть пример ниже:
+
+```
+git clone https://github.com/djakuzi/team-bot.git
+cd team-bot
+npm install
+```
+
+## 2. Настройка переменных окружения
+
+### 2.1 Создание файла .env в корне проекта и заполнение его по [шаблону](https://github.com/djakuzi/team-bot/blob/main/template-env). Можно посмотреть пример ниже:
 
 ```.env
 #BOT
@@ -21,42 +31,42 @@ AI_API_TOKEN = 'sk-or-v1-a6cf49f02d0ceb4feac5793e4aaf7dfd9330930efb5e7c8e1bbcb11
 * AI_API_TOKEN - Создайте аккаунт на [openRouter](https://openrouter.ai) и создайте [токен](https://openrouter.ai/settings/keys)
 
 
-## 2. Инициализация базы данных через Prisma
+## 3. Инициализация базы данных через Prisma
 
-### 2.1. Генерация Prisma Client
+### 3.1. Генерация Prisma Client
 
 ```
 npx prisma generate
 ```
 
-### 2.2. Генерация Prisma Client(если есть)
+### 3.2. Генерация Prisma Client(если есть)
 
 ```
 npx prisma migrate deploy
 ```
 
-### 2.3. Заполнение базы начальными данными (seed)
+### 3.3. Заполнение базы начальными данными (seed)
 
 ```
 npm run prisma:seed
 ```
 
-## 3. Запуск
+## 4. Запуск
 
-### 3.1. В режиме разработки с автообновлением
+### 4.1. В режиме разработки с автообновлением
 
 ```
 npm run start:dev
 ```
 
-### 3.2. В продакшн режиме
+### 4.2. В продакшн режиме
 
 ```
 npm run build
 npm run start:prod
 ```
 
-### 2.3. Заполнение базы начальными данными (seed)
+### 4.3. Заполнение базы начальными данными (seed)
 
 ```
 npm run prisma:seed
