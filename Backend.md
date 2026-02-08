@@ -1,4 +1,4 @@
-# Parts documentation
+# Documentation
 
 ## 1. [Deployment](https://github.com/djakuzi/team-bot/wiki/Backend.Deployment)
 ## 2. [Description](https://github.com/djakuzi/team-bot/wiki/Backend.Description)
