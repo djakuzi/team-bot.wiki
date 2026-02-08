@@ -4,4 +4,4 @@
 ### 2. [Description](https://github.com/djakuzi/team-bot/wiki/Backend.Description)
 ### 3. [Database](https://github.com/djakuzi/team-bot/wiki/Backend.Database)
 ### 4. [Tg-Bot](https://github.com/djakuzi/team-bot/wiki/Backend.Tg‐Bot)
-### 4. [AI](https://github.com/djakuzi/team-bot/wiki/Backend.Ai)
+### 4. [Ai](https://github.com/djakuzi/team-bot/wiki/Backend.Ai)
