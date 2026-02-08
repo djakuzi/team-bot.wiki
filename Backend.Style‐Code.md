@@ -27,9 +27,9 @@
 
 > **  .interface.ts или .type.ts — типы и интерфейсы.
 
-- Абстрактные классы могут иметь префикс A (например, ASceneBot.abstract.ts).
-- Интерфейсы начинаются с I (например, ISchemeProvider.interface.ts).
-- Типы — с T (например, TUpdate.type.ts).
+- Абстрактные классы могут иметь префикс A (например, ```abstract class ASceneBot {}```).
+- Интерфейсы начинаются с I (например, ```interface ISceneBot {}```).
+- Типы — с T (например, ```type TSceneBot {}```).
 
 
 ## 3. Константы
