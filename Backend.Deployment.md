@@ -39,16 +39,18 @@ AI_API_TOKEN = 'sk-or-v1-a6cf49f02d0ceb4feac5793e4aaf7dfd9330930efb5e7c8e1bbcb11
 npx prisma generate
 ```
 
-### 3.2. Генерация Prisma Client(если есть)
+### 3.2. Инициализация базы 
 
 ```
-npx prisma migrate deploy
+npx prisma migrate dev --name init
+
 ```
 
 ### 3.3. Заполнение базы начальными данными (seed)
 
 ```
-npm run prisma:seed
+npx ts-node prisma/seed.ts
+
 ```
 
 ## 4. Запуск
