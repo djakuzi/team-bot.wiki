@@ -1,4 +1,4 @@
-База данных SqlLite + Prisma.
+База данных SQLite + Prisma.
 
 ## 1. Работа с БД через Prisma
 
