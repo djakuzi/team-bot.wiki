@@ -22,6 +22,9 @@ NODE_PORT = '6666'
 #DATABASE
 DATABASE_URL="file:./dev.db"
 
+#TIMEZONE
+TZ = Europe/Moscow
+
 #AI
 AI_API_TOKEN = 'sk-or-v1-a6cf49f02d0ceb4feac5793e4aaf7dfd9330930efb5e7c8e1bbcb11ae7ccf99a4332423423'
 AI_MODELS = deepseek/deepseek-r1-0528:free,openai/gpt-oss-120b:free,qwen/qwen3-235b-a22b-thinking-2507,google/gemma-3n-e4b-it:free;
